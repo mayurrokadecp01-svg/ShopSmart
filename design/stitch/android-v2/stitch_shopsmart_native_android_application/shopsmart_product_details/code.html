@@ -1,0 +1,260 @@
+<!DOCTYPE html><html class="h-full" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed-dim": "#cfbcff", "surface-container-high": "#ece6ed", "surface-tint": "#6750a4", "error-container": "#ffdad6", "tertiary": "#633b48", "secondary-container": "#9ff2e4", "on-secondary-fixed": "#00201c", "on-error-container": "#93000a", "surface-dim": "#ded8df", "on-tertiary-fixed-variant": "#633b48", "tertiary-fixed-dim": "#eeb8c8", "surface": "#fef7ff", "on-secondary": "#ffffff", "inverse-on-surface": "#f5eff6", "secondary-fixed": "#9ff2e4", "surface-container": "#f2ecf3", "background": "#fef7ff", "surface-variant": "#e6e1e8", "secondary-fixed-dim": "#84d5c8", "on-primary-fixed": "#22005d", "surface-container-lowest": "#ffffff", "outline-variant": "#cbc4d2", "inverse-primary": "#cfbcff", "primary-fixed": "#e9ddff", "on-secondary-container": "#117166", "surface-container-low": "#f8f2f9", "on-secondary-fixed-variant": "#005048", "secondary": "#016a60", "on-tertiary-container": "#ffcbda", "primary": "#4f378a", "on-surface-variant": "#494551", "tertiary-fixed": "#ffd9e3", "on-tertiary-fixed": "#31111d", "error": "#ba1a1a", "tertiary-container": "#7d5260", "on-primary": "#ffffff", "on-primary-container": "#e0d2ff", "outline": "#7a7582", "on-tertiary": "#ffffff", "on-surface": "#1d1b20", "on-error": "#ffffff", "surface-bright": "#fef7ff", "on-background": "#1d1b20", "surface-container-highest": "#e6e1e8", "on-primary-fixed-variant": "#4f378a", "primary-container": "#6750a4", "inverse-surface": "#322f35" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1rem", "margin": "1rem", "space-xl": "2rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem" }, "fontFamily": { "display-lg": ["Roboto Flex"], "headline-lg": ["Roboto Flex"], "label-sm": ["Roboto Flex"], "label-lg": ["Roboto Flex"], "body-md": ["Roboto Flex"], "display-md": ["Roboto Flex"], "title-md": ["Roboto Flex"], "body-lg": ["Roboto Flex"], "body-sm": ["Roboto Flex"], "label-md": ["Roboto Flex"], "headline-sm": ["Roboto Flex"], "title-lg": ["Roboto Flex"], "headline-md": ["Roboto Flex"], "title-sm": ["Roboto Flex"], "display-sm": ["Roboto Flex"] }, "fontSize": { "display-lg": ["57px", { "lineHeight": "64px", "letterSpacing": "-0.25px", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "0px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.25px", "fontWeight": "400" }], "display-md": ["45px", { "lineHeight": "52px", "letterSpacing": "0px", "fontWeight": "400" }], "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.15px", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0.5px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.4px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500" }], "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "0px", "fontWeight": "400" }], "title-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "0px", "fontWeight": "500" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "0px", "fontWeight": "400" }], "title-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500" }], "display-sm": ["36px", { "lineHeight": "44px", "letterSpacing": "0px", "fontWeight": "400" }] } } } }</script><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface text-on-surface font-body-md text-body-md min-h-full flex flex-col antialiased selection:bg-primary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-6 px-margin flex items-center justify-between text-on-surface-variant"><span class="font-label-sm text-label-sm font-medium tracking-tight">09:41</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[14px]">wifi</span><span class="material-symbols-outlined text-[16px]">battery_full</span></div></div><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><button aria-label="Go back" class="w-10 h-10 -ml-2 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors active:scale-95" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><div class="flex flex-col min-w-0"><h1 class="font-title-lg text-title-lg text-on-surface truncate leading-tight font-semibold">Product Details</h1><span class="font-label-sm text-label-sm text-on-surface-variant truncate">ShopSmart</span></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Share product" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">share</span></button><button aria-label="Search catalog" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">search</span></button></div></div></header><main class="flex-1 w-full pt-[88px] pb-[104px] px-margin bg-surface"><div class="flex flex-col w-full pb-6 space-y-space-md">
+<!-- Offline Sync / Room DB Status Bar Indicator -->
+<div class="flex items-center justify-between px-space-md py-space-sm bg-secondary-container/70 rounded-xl text-on-secondary-container"><div class="flex items-center gap-space-xs min-w-0"><span class="material-symbols-outlined text-[18px] shrink-0 text-secondary" style="font-variation-settings: 'FILL' 1;">offline_bolt</span><span class="font-label-md text-label-md font-medium truncate">Available offline • Browse &amp; cart anytime</span></div><span class="font-label-sm text-label-sm bg-surface/80 text-secondary px-2.5 py-0.5 rounded-full font-medium shrink-0 shadow-sm">Saved Locally</span></div>
+<!-- Product Image Gallery & Showcase Card -->
+<div class="relative w-full rounded-2xl bg-surface-container-low p-space-md shadow-sm overflow-hidden flex flex-col items-center">
+<!-- Top Tags Overlay -->
+<div class="w-full flex items-center justify-between z-10 mb-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-container text-on-tertiary-container font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+        25% OFF
+      </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+        Top Rated
+      </span>
+</div>
+<!-- Main Showcase Image Placeholder -->
+<div class="relative w-full aspect-square max-h-[300px] flex items-center justify-center my-1">
+<img alt="Sony WH-1000XM5 Wireless Headphones" class="w-full h-full object-contain transition-all duration-300 transform scale-100" data-alt="Studio product photograph of modern sleek Sony WH-1000XM5 wireless over-ear noise-cancelling headphones in matte midnight silver finish. Soft ambient studio lighting against a clean muted lilac-gray minimal background, showing plush leatherette ear cushions, tapered headband silhouette, and polished metallic hinge details with ultra-crisp focus." id="main-product-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwyrM73i4r-BlEeX6lxfL7HKuadNdtASmaa9zSsoPxf_jkRLH2dPM3iO8ykVJ69YZFWjHcvOhD_yMHnTIMok_2q1QHJDVOzn7IdG-bIfODAAIk0OVti8f7iDwns8JAC108HuYtnXcdcj6hAJhRWONy1_8tLIXEa5kxMyldVGqTEkQewnWZ0V0Sm_XBFtWx5bTO1kN-aWw33GdPzLHkevIytMZRpdpCVGPigttSj-A">
+<!-- Tactile 360/Zoom assist chip -->
+<button class="absolute bottom-2 right-2 flex items-center gap-1 bg-surface/90 text-on-surface font-label-sm text-label-sm px-2.5 py-1.5 rounded-full shadow-md backdrop-blur-sm active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">view_in_ar</span>
+<span>Interactive</span>
+</button>
+</div>
+<!-- Carousel Indicator Dots & Counter -->
+<div class="flex items-center justify-center gap-1.5 mt-2">
+<button aria-label="Slide 1" class="w-6 h-2 rounded-full bg-primary transition-all duration-200"></button>
+<button aria-label="Slide 2" class="w-2 h-2 rounded-full bg-outline-variant hover:bg-outline transition-all duration-200"></button>
+<button aria-label="Slide 3" class="w-2 h-2 rounded-full bg-outline-variant hover:bg-outline transition-all duration-200"></button>
+<button aria-label="Slide 4" class="w-2 h-2 rounded-full bg-outline-variant hover:bg-outline transition-all duration-200"></button>
+</div>
+</div>
+<!-- Product Metadata & Rating -->
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-primary font-bold">Sony • Electronics &amp; Audio</span>
+<span class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+        Free Express
+      </span>
+</div>
+<h1 class="font-headline-sm text-headline-sm font-semibold text-on-surface leading-tight">
+      Sony WH-1000XM5 Wireless Noise-Cancelling Headphones
+    </h1>
+<!-- Rating & Social Proof Badges -->
+<div class="flex flex-wrap items-center gap-2 pt-1">
+<div class="flex items-center gap-1 bg-surface-container-high px-2.5 py-1 rounded-full text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-amber-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold">4.8</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(1,240 reviews)</span>
+</div>
+<div class="flex items-center gap-1 bg-secondary-fixed text-on-secondary-fixed px-2.5 py-1 rounded-full"><span class="material-symbols-outlined text-[14px]">download_done</span><span class="font-label-sm text-label-sm font-medium">Available offline</span></div>
+</div>
+</div>
+<!-- Pricing Card & Stock Status -->
+<div class="bg-surface-container rounded-2xl p-space-md space-y-space-xs shadow-sm">
+<div class="flex items-baseline justify-between">
+<div class="flex items-baseline gap-2">
+<span class="font-headline-md text-headline-md font-bold text-primary">$299.99</span>
+<span class="font-title-sm text-title-sm line-through text-on-surface-variant">$399.99</span>
+</div>
+<span class="font-label-md text-label-md px-2.5 py-1 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed font-bold">
+        Save $100.00
+      </span>
+</div>
+<div class="flex items-center gap-2 pt-1 text-secondary font-label-md text-label-md font-medium"><span class="w-2.5 h-2.5 rounded-full bg-secondary inline-block animate-pulse"></span><span>In Stock • Ships immediately</span></div>
+</div>
+<!-- Quick Feature Spec Badges -->
+<div class="grid grid-cols-3 gap-2">
+<div class="flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low text-center">
+<span class="material-symbols-outlined text-primary text-[22px] mb-1">battery_charging_full</span>
+<span class="font-title-sm text-title-sm font-bold text-on-surface">30 Hours</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Quick Charge</span>
+</div>
+<div class="flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low text-center">
+<span class="material-symbols-outlined text-primary text-[22px] mb-1">headphones</span>
+<span class="font-title-sm text-title-sm font-bold text-on-surface">LDAC &amp; Hi-Res</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Lossless Audio</span>
+</div>
+<div class="flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low text-center">
+<span class="material-symbols-outlined text-primary text-[22px] mb-1">hub</span>
+<span class="font-title-sm text-title-sm font-bold text-on-surface">Multipoint</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Dual Device</span>
+</div>
+</div>
+<!-- Color / Variant Picker -->
+<div class="flex flex-col space-y-space-sm pt-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm font-medium text-on-surface">
+        Color Variant: <span class="font-bold text-primary" id="selected-color-label">Midnight Silver</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 options</span>
+</div>
+<div class="flex items-center gap-3">
+<!-- Midnight Silver (Selected) -->
+<button aria-label="Select Midnight Silver" class="color-option relative flex items-center gap-2 p-1.5 pr-3 rounded-full bg-primary-fixed text-on-primary-fixed shadow-sm transition-all" onclick="selectColor('Midnight Silver', this)" type="button">
+<span class="w-7 h-7 rounded-full bg-slate-300 flex items-center justify-center text-primary shadow-inner">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</span>
+<span class="font-label-md text-label-md font-semibold">Silver</span>
+</button>
+<!-- Matte Black -->
+<button aria-label="Select Matte Black" class="color-option relative flex items-center gap-2 p-1.5 pr-3 rounded-full bg-surface-container text-on-surface transition-all" onclick="selectColor('Matte Black', this)" type="button">
+<span class="w-7 h-7 rounded-full bg-neutral-900 shadow-inner"></span>
+<span class="font-label-md text-label-md font-medium">Black</span>
+</button>
+<!-- Sandstone White -->
+<button aria-label="Select Sandstone White" class="color-option relative flex items-center gap-2 p-1.5 pr-3 rounded-full bg-surface-container text-on-surface transition-all" onclick="selectColor('Sandstone White', this)" type="button">
+<span class="w-7 h-7 rounded-full bg-stone-100 shadow-inner"></span>
+<span class="font-label-md text-label-md font-medium">Sandstone</span>
+</button>
+</div>
+</div>
+<!-- Collapsible Specifications & Details Accordion -->
+<div class="rounded-2xl bg-surface-container-low overflow-hidden">
+<button class="w-full flex items-center justify-between p-space-md text-left active:bg-surface-container-high transition-colors" onclick="toggleAccordion('desc-content', 'desc-chevron')" type="button">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">tune</span>
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Product Overview &amp; Specifications</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="desc-chevron">expand_less</span>
+</button>
+<div class="px-space-md pb-space-md space-y-space-sm" id="desc-content">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        The Sony WH-1000XM5 redefines distraction-free listening with two processors controlling eight microphones for unmatched Auto NC Optimizer noise cancellation. Features precision voice pickup with beamforming mics and integrated touch sensor controls.
+      </p>
+<div class="grid grid-cols-2 gap-2 pt-2">
+<div class="p-2.5 rounded-lg bg-surface-container">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Driver Unit</span>
+<span class="font-label-md text-label-md font-medium text-on-surface">30mm Carbon Fiber</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Weight</span>
+<span class="font-label-md text-label-md font-medium text-on-surface">Approx. 250g</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Bluetooth</span>
+<span class="font-label-md text-label-md font-medium text-on-surface">v5.2 (SBC, AAC, LDAC)</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Fast Charge</span>
+<span class="font-label-md text-label-md font-medium text-on-surface">3 min = 3 hrs play</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Offline Local Cache Architecture Card -->
+<div class="flex items-start gap-space-sm p-space-md rounded-2xl bg-surface-container-high/60"><div class="p-2 rounded-xl bg-secondary-fixed text-on-secondary-fixed shrink-0"><span class="material-symbols-outlined text-[20px]">cloud_done</span></div><div class="flex flex-col space-y-0.5"><span class="font-title-sm text-title-sm font-semibold text-on-surface">Offline-ready item</span><p class="font-body-sm text-body-sm text-on-surface-variant">Saved to your device for instant offline access and quick cart additions.</p></div></div>
+<!-- Sticky Purchase Panel (Material 3 Surface Container Bottom Elevation) -->
+<div class="sticky bottom-0 -mx-margin px-margin py-3 bg-surface-container-high/95 backdrop-blur-md rounded-t-2xl shadow-[0_-4px_16px_rgba(0,0,0,0.06)] z-40 flex items-center gap-space-sm">
+<!-- Quantity Counter -->
+<div class="flex items-center bg-surface-container-lowest rounded-full p-1 shadow-sm shrink-0">
+<button aria-label="Decrease quantity" class="w-9 h-9 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors active:scale-90" onclick="updateQty(-1)" type="button">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<span class="w-7 text-center font-title-sm text-title-sm font-bold text-on-surface" id="qty-counter">1</span>
+<button aria-label="Increase quantity" class="w-9 h-9 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors active:scale-90" onclick="updateQty(1)" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+<!-- Favorite Wishlist Toggle -->
+<button aria-label="Add to wishlist" class="w-11 h-11 flex items-center justify-center rounded-full bg-surface-container-lowest text-on-surface hover:text-error transition-all active:scale-90 shadow-sm shrink-0" id="favorite-btn" onclick="toggleWishlist()" type="button">
+<span class="material-symbols-outlined text-[22px]" id="favorite-icon">favorite_border</span>
+</button>
+<!-- Main M3 Filled Button CTA -->
+<button class="flex-1 h-11 flex items-center justify-center gap-2 px-space-md rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold shadow-md hover:bg-primary/95 active:scale-[0.98] transition-all" id="add-cart-btn" onclick="handleAddToCart()" type="button">
+<span class="material-symbols-outlined text-[20px]" id="btn-cart-icon">shopping_bag</span>
+<span id="btn-cart-text">Add to Cart • $299.99</span>
+</button>
+</div>
+</div>
+<script>
+  let currentQty = 1;
+  const unitPrice = 299.99;
+  let isFavorited = false;
+
+  function updateQty(delta) {
+    currentQty = Math.max(1, Math.min(10, currentQty + delta));
+    document.getElementById('qty-counter').innerText = currentQty;
+    const total = (unitPrice * currentQty).toFixed(2);
+    document.getElementById('btn-cart-text').innerText = `Add to Cart • $${total}`;
+  }
+
+  function toggleWishlist() {
+    isFavorited = !isFavorited;
+    const icon = document.getElementById('favorite-icon');
+    const btn = document.getElementById('favorite-btn');
+    if (isFavorited) {
+      icon.innerText = 'favorite';
+      icon.style.fontVariationSettings = "'FILL' 1";
+      btn.classList.add('text-error', 'bg-tertiary-fixed');
+    } else {
+      icon.innerText = 'favorite_border';
+      icon.style.fontVariationSettings = "'FILL' 0";
+      btn.classList.remove('text-error', 'bg-tertiary-fixed');
+    }
+  }
+
+  function selectColor(colorName, btnElem) {
+    document.getElementById('selected-color-label').innerText = colorName;
+    const buttons = document.querySelectorAll('.color-option');
+    buttons.forEach(b => {
+      b.classList.remove('bg-primary-fixed', 'text-on-primary-fixed');
+      b.classList.add('bg-surface-container', 'text-on-surface');
+      const innerCheck = b.querySelector('.material-symbols-outlined');
+      if (innerCheck) innerCheck.remove();
+    });
+
+    btnElem.classList.remove('bg-surface-container', 'text-on-surface');
+    btnElem.classList.add('bg-primary-fixed', 'text-on-primary-fixed');
+    const swatchCircle = btnElem.querySelector('span');
+    if (swatchCircle && !swatchCircle.querySelector('.material-symbols-outlined')) {
+      const check = document.createElement('span');
+      check.className = 'material-symbols-outlined text-[16px] font-bold text-primary';
+      check.innerText = 'check';
+      swatchCircle.appendChild(check);
+    }
+  }
+
+  function toggleAccordion(contentId, chevronId) {
+    const content = document.getElementById(contentId);
+    const chevron = document.getElementById(chevronId);
+    if (content.classList.contains('hidden')) {
+      content.classList.remove('hidden');
+      chevron.style.transform = 'rotate(0deg)';
+    } else {
+      content.classList.add('hidden');
+      chevron.style.transform = 'rotate(180deg)';
+    }
+  }
+
+  function handleAddToCart() {
+    const btn = document.getElementById('add-cart-btn');
+    const icon = document.getElementById('btn-cart-icon');
+    const text = document.getElementById('btn-cart-text');
+
+    btn.classList.remove('bg-primary', 'text-on-primary');
+    btn.classList.add('bg-secondary', 'text-on-secondary');
+    icon.innerText = 'done_all';
+    text.innerText = `Added (${currentQty}) to Cart!`;
+
+    setTimeout(() => {
+      btn.classList.remove('bg-secondary', 'text-on-secondary');
+      btn.classList.add('bg-primary', 'text-on-primary');
+      icon.innerText = 'shopping_bag';
+      const total = (unitPrice * currentQty).toFixed(2);
+      text.innerText = `Add to Cart • $${total}`;
+    }, 1800);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container/95 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="[&amp;_.indicator]:bg-primary-fixed [&amp;_.indicator]:text-on-primary-fixed text-on-surface font-semibold"><div class="h-20 px-space-xs flex items-center justify-around"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant group" data-path="home" href="#"><div class="indicator px-4 py-1 rounded-full flex items-center justify-center transition-all duration-200 group-hover:bg-surface-container-highest"><span class="material-symbols-outlined text-[24px]">home</span></div><span class="font-label-md text-label-md mt-1 transition-colors">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant group" data-path="categories" href="#"><div class="indicator px-4 py-1 rounded-full flex items-center justify-center transition-all duration-200 group-hover:bg-surface-container-highest"><span class="material-symbols-outlined text-[24px]">category</span></div><span class="font-label-md text-label-md mt-1 transition-colors">Categories</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant group" data-path="wishlist" href="#"><div class="indicator px-4 py-1 rounded-full flex items-center justify-center relative transition-all duration-200 group-hover:bg-surface-container-highest"><span class="material-symbols-outlined text-[24px]">favorite</span><span class="absolute top-0.5 right-2 w-2 h-2 rounded-full bg-error"></span></div><span class="font-label-md text-label-md mt-1 transition-colors">Wishlist</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant group" data-path="cart" href="#"><div class="indicator px-4 py-1 rounded-full flex items-center justify-center relative transition-all duration-200 group-hover:bg-surface-container-highest"><span class="material-symbols-outlined text-[24px]">shopping_cart</span><span class="absolute -top-0.5 -right-0.5 px-1 min-w-[16px] h-4 rounded-full bg-error text-on-error font-label-sm text-[10px] leading-none flex items-center justify-center font-bold">3</span></div><span class="font-label-md text-label-md mt-1 transition-colors">Cart</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant group" data-path="profile" href="#"><div class="indicator px-4 py-1 rounded-full flex items-center justify-center transition-all duration-200 group-hover:bg-surface-container-highest"><span class="material-symbols-outlined text-[24px]">account_circle</span></div><span class="font-label-md text-label-md mt-1 transition-colors">Profile</span></a></div></nav>
+
+</body></html>

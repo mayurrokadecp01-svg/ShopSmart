@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "title": "MacBook Pro 14 M3",
+    "description": "Apple M3 Pro chip with 12-core CPU, 18-core GPU, 14.2-inch Liquid Retina XDR display, 18GB unified memory, 512GB SSD storage.",
+    "category": "laptops",
+    "price": 1999.00,
+    "discountPercentage": 10.0,
+    "rating": 4.85,
+    "stock": 18,
+    "brand": "Apple",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/laptops/Apple%20MacBook%20Pro%2014%20Inch%20Space%20Grey/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/laptops/Apple%20MacBook%20Pro%2014%20Inch%20Space%20Grey/1.png"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Dell XPS 13 Plus",
+    "description": "13.4-inch OLED 3.5K touch display, Intel Core i7-1360P, 16GB LPDDR5 RAM, 1TB SSD, capacitive touch function row.",
+    "category": "laptops",
+    "price": 1499.99,
+    "discountPercentage": 12.5,
+    "rating": 4.62,
+    "stock": 14,
+    "brand": "Dell",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/laptops/Dell%20XPS%2013%209343/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/laptops/Dell%20XPS%2013%209343/1.png"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "ThinkPad X1 Carbon Gen 11",
+    "description": "Ultralight business laptop with 14-inch 2.8K OLED display, Intel Core i7-1365U vPro, 32GB RAM, renowned ergonomic keyboard.",
+    "category": "laptops",
+    "price": 1749.00,
+    "discountPercentage": 8.0,
+    "rating": 4.70,
+    "stock": 20,
+    "brand": "Lenovo",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/laptops/Lenovo%20Yoga%20920/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/laptops/Lenovo%20Yoga%20920/1.png"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "ASUS ROG Zephyrus G14",
+    "description": "Compact gaming powerhouse with AMD Ryzen 9 8945HS, NVIDIA GeForce RTX 4070, 14-inch 3K 120Hz OLED, 32GB RAM.",
+    "category": "laptops",
+    "price": 1899.99,
+    "discountPercentage": 15.0,
+    "rating": 4.78,
+    "stock": 9,
+    "brand": "Asus",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/laptops/Asus%20Zenbook%20Pro%20Dual%20Screen%20Laptop/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/laptops/Asus%20Zenbook%20Pro%20Dual%20Screen%20Laptop/1.png"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "HP Spectre x360 2-in-1",
+    "description": "Versatile convertible laptop with 16-inch UHD+ touch screen, Intel Core Ultra 7, Intel Arc Graphics, 16GB RAM, rechargeable stylus included.",
+    "category": "laptops",
+    "price": 1599.00,
+    "discountPercentage": 14.0,
+    "rating": 4.55,
+    "stock": 12,
+    "brand": "HP",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/laptops/HP%20Pavilion%2015-DK1056WM/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/laptops/HP%20Pavilion%2015-DK1056WM/1.png"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "iPhone 15 Pro Max",
+    "description": "Forged in titanium with 6.7-inch Super Retina XDR display, A17 Pro chip, 48MP main camera system with 5x optical zoom, Action button.",
+    "category": "smartphones",
+    "price": 1199.00,
+    "discountPercentage": 5.0,
+    "rating": 4.90,
+    "stock": 35,
+    "brand": "Apple",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/smartphones/iPhone%2013%20Pro/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/smartphones/iPhone%2013%20Pro/1.png"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Samsung Galaxy S24 Ultra",
+    "description": "Galaxy AI features, titanium frame, 6.8-inch Dynamic AMOLED 2X, Snapdragon 8 Gen 3, embedded S Pen, 200MP camera system.",
+    "category": "smartphones",
+    "price": 1299.99,
+    "discountPercentage": 7.5,
+    "rating": 4.82,
+    "stock": 28,
+    "brand": "Samsung",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/smartphones/Samsung%20Galaxy%20S8/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/smartphones/Samsung%20Galaxy%20S8/1.png"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Google Pixel 8 Pro",
+    "description": "Google Tensor G3, immersive 6.7-inch Super Actua display, pro triple rear camera system with Best Take and Magic Editor, 5050mAh battery.",
+    "category": "smartphones",
+    "price": 999.00,
+    "discountPercentage": 10.0,
+    "rating": 4.68,
+    "stock": 22,
+    "brand": "Google",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/smartphones/Realme%20C35/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/smartphones/Realme%20C35/1.png"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "OnePlus 12",
+    "description": "Snapdragon 8 Gen 3, 4th Gen Hasselblad Camera System, 5400mAh battery with 100W SUPERVOOC charging, 2K 120Hz ProXDR display.",
+    "category": "smartphones",
+    "price": 799.00,
+    "discountPercentage": 12.0,
+    "rating": 4.60,
+    "stock": 19,
+    "brand": "OnePlus",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/smartphones/Oppo%20A57/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/smartphones/Oppo%20A57/1.png"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Xiaomi 14 Ultra",
+    "description": "Leica quad-camera system with 1-inch sensor, Snapdragon 8 Gen 3, All-Around Liquid Display, 90W HyperCharge, IP68 water resistance.",
+    "category": "smartphones",
+    "price": 1099.00,
+    "discountPercentage": 15.0,
+    "rating": 4.58,
+    "stock": 15,
+    "brand": "Xiaomi",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/smartphones/Realme%209%20Pro%20Plus/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/smartphones/Realme%209%20Pro%20Plus/1.png"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Rolex Submariner Date",
+    "description": "Oystersteel 41mm dive watch with black Cerachrom bezel, black dial with luminescent hour markers, Calibre 3235 automatic movement.",
+    "category": "mens-watches",
+    "price": 10250.00,
+    "discountPercentage": 3.0,
+    "rating": 4.95,
+    "stock": 4,
+    "brand": "Rolex",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/mens-watches/Rolex%20Submariner%20Watch/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/mens-watches/Rolex%20Submariner%20Watch/1.png"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Omega Speedmaster Professional",
+    "description": "The legendary Moonwatch. 42mm stainless steel case, Hesalite crystal, manual-wind Co-Axial Master Chronometer Calibre 3861.",
+    "category": "mens-watches",
+    "price": 6600.00,
+    "discountPercentage": 5.0,
+    "rating": 4.91,
+    "stock": 6,
+    "brand": "Omega",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/mens-watches/Rolex%20Cellini%20Date%20Black%20Dial/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/mens-watches/Rolex%20Cellini%20Date%20Black%20Dial/1.png"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "TAG Heuer Carrera Chronograph",
+    "description": "39mm vintage 'Glassbox' sapphire crystal, signature blue dial, TH20-00 automatic movement with 80-hour power reserve.",
+    "category": "mens-watches",
+    "price": 3200.00,
+    "discountPercentage": 10.0,
+    "rating": 4.75,
+    "stock": 8,
+    "brand": "TAG Heuer",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/mens-watches/Rolex%20Cellini%20Moonphase/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/mens-watches/Rolex%20Cellini%20Moonphase/1.png"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Seiko Prospex Speedtimer",
+    "description": "Solar chronograph with panda dial, 39mm stainless steel case, curved sapphire crystal, Calibre V192 with 6-month power reserve.",
+    "category": "mens-watches",
+    "price": 675.00,
+    "discountPercentage": 15.0,
+    "rating": 4.65,
+    "stock": 25,
+    "brand": "Seiko",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/mens-watches/Rolex%20Datejust%20Black%20Dial/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/mens-watches/Rolex%20Datejust%20Black%20Dial/1.png"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Tissot PRX Powermatic 80",
+    "description": "Integrated bracelet retro sports watch, 40mm steel case, blue waffle dial, Swiss automatic Powermatic 80 movement with Nivachron hairspring.",
+    "category": "mens-watches",
+    "price": 725.00,
+    "discountPercentage": 12.0,
+    "rating": 4.72,
+    "stock": 30,
+    "brand": "Tissot",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/mens-watches/Rolex%20Submariner%20Watch/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/mens-watches/Rolex%20Submariner%20Watch/1.png"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Classic Oxford Cotton Shirt",
+    "description": "Tailored fit button-down shirt woven from premium 100% Supima cotton. Breathable, durable, and versatile for work or weekend.",
+    "category": "mens-shirts",
+    "price": 79.50,
+    "discountPercentage": 20.0,
+    "rating": 4.50,
+    "stock": 45,
+    "brand": "Brooks Brothers",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/mens-shirts/Blue%20&%20Black%20Check%20Shirt/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/mens-shirts/Blue%20&%20Black%20Check%20Shirt/1.png"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Linen Long Sleeve Casual Shirt",
+    "description": "Pure French linen shirt with relaxed collar, garment-washed for a soft feel. Perfect lightweight layer for warmer climates.",
+    "category": "mens-shirts",
+    "price": 65.00,
+    "discountPercentage": 15.0,
+    "rating": 4.42,
+    "stock": 38,
+    "brand": "Uniqlo",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/mens-shirts/Gigabyte%20Aorus%20Men%20Tshirt/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/mens-shirts/Gigabyte%20Aorus%20Men%20Tshirt/1.png"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Merino Wool Knit Polo",
+    "description": "Fine-gauge 100% Merino wool polo shirt with three-button placket and ribbed cuffs. Temperature-regulating and naturally odor-resistant.",
+    "category": "mens-shirts",
+    "price": 95.00,
+    "discountPercentage": 10.0,
+    "rating": 4.68,
+    "stock": 26,
+    "brand": "Reiss",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/mens-shirts/Man%20Short%20Sleeve%20Shirt/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/mens-shirts/Man%20Short%20Sleeve%20Shirt/1.png"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Selvedge Denim Overshirt",
+    "description": "Heavyweight 12oz Japanese selvedge denim shacket with dual flap chest pockets, antique brass buttons, and reinforced side seams.",
+    "category": "mens-shirts",
+    "price": 145.00,
+    "discountPercentage": 18.0,
+    "rating": 4.61,
+    "stock": 19,
+    "brand": "Levi's",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/mens-shirts/Men%20Check%20Shirt/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/mens-shirts/Men%20Check%20Shirt/1.png"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Performance Stretch Poplin Shirt",
+    "description": "Moisture-wicking, wrinkle-free dress shirt with 4-way stretch fabric. Hidden under-collar buttons ensure a sharp silhouette all day.",
+    "category": "mens-shirts",
+    "price": 88.00,
+    "discountPercentage": 25.0,
+    "rating": 4.54,
+    "stock": 32,
+    "brand": "Rhone",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/mens-shirts/Blue%20&%20Black%20Check%20Shirt/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/mens-shirts/Blue%20&%20Black%20Check%20Shirt/1.png"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Scandinavian Minimalist Lounge Chair",
+    "description": "Solid American white oak frame with top-grain cognac leather upholstery. Ergonomically angled backrest for optimal living room relaxation.",
+    "category": "furniture",
+    "price": 549.00,
+    "discountPercentage": 12.0,
+    "rating": 4.80,
+    "stock": 11,
+    "brand": "Article",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/furniture/Annibale%20Colombo%20Bed/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/furniture/Annibale%20Colombo%20Bed/1.png"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Walnut Mid-Century Coffee Table",
+    "description": "Architectural coffee table crafted from solid American walnut with rounded bevelled edges, lower slatted storage shelf, and brass foot caps.",
+    "category": "furniture",
+    "price": 389.00,
+    "discountPercentage": 15.0,
+    "rating": 4.64,
+    "stock": 16,
+    "brand": "West Elm",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/furniture/Annibale%20Colombo%20Sofa/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/furniture/Annibale%20Colombo%20Sofa/1.png"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Ergonomic Task Desk Chair",
+    "description": "Synchronous tilt mechanism, 3D adjustable armrests, breathable dual-layer mesh back support, and heavy-duty aluminium star base.",
+    "category": "furniture",
+    "price": 420.00,
+    "discountPercentage": 20.0,
+    "rating": 4.71,
+    "stock": 24,
+    "brand": "Herman Miller",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/furniture/Bedside%20Table%20African%20Cherry/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/furniture/Bedside%20Table%20African%20Cherry/1.png"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Solid Oak Extendable Dining Table",
+    "description": "Seats 6 to 10 with easy butterfly extension mechanism. Finished in water-based matte clear coat that preserves natural wood grain.",
+    "category": "furniture",
+    "price": 899.00,
+    "discountPercentage": 10.0,
+    "rating": 4.77,
+    "stock": 7,
+    "brand": "Castlery",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/furniture/Carpets%20Sleeper%20Chair/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/furniture/Carpets%20Sleeper%20Chair/1.png"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Bouclé Swivel Accent Armchair",
+    "description": "Plush ivory bouclé fabric on a concealed 360-degree smooth swivel base. Deep cocooning seat profile suitable for bedrooms or study.",
+    "category": "furniture",
+    "price": 479.00,
+    "discountPercentage": 14.0,
+    "rating": 4.59,
+    "stock": 13,
+    "brand": "CB2",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/furniture/Annibale%20Colombo%20Bed/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/furniture/Annibale%20Colombo%20Bed/1.png"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Advanced Repair Facial Serum",
+    "description": "Multi-molecular hyaluronic acid and tri-peptide concentrate that deeply hydrates, plumps fine lines, and restores skin barrier resilience.",
+    "category": "beauty",
+    "price": 82.00,
+    "discountPercentage": 15.0,
+    "rating": 4.88,
+    "stock": 42,
+    "brand": "Estée Lauder",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Essence%20Mascara%20Lash%20Princess/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/beauty/Essence%20Mascara%20Lash%20Princess/1.png"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Velvet Matte Lipstick Rouge",
+    "description": "High-pigment, weightless matte lipstick with botanical oils and wild mango butter for 12-hour continuous wear without feathering.",
+    "category": "beauty",
+    "price": 38.00,
+    "discountPercentage": 10.0,
+    "rating": 4.67,
+    "stock": 60,
+    "brand": "Chanel",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Eyeshadow%20Palette%20with%20Mirror/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/beauty/Eyeshadow%20Palette%20with%20Mirror/1.png"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Radiance C Complex Daily Moisturizer",
+    "description": "Lightweight brightening gel-cream with 10% stabilized Vitamin C, niacinamide, and squalane to even skin tone and protect against oxidative stress.",
+    "category": "beauty",
+    "price": 54.00,
+    "discountPercentage": 18.0,
+    "rating": 4.60,
+    "stock": 36,
+    "brand": "Drunk Elephant",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Powder%20Canister/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/beauty/Powder%20Canister/1.png"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Botanical Eau de Parfum 100ml",
+    "description": "Artisanal niche fragrance featuring sparkling bergamot, cedarwood, cardamom, and vetiver. Hand-poured in Grasse, France.",
+    "category": "beauty",
+    "price": 165.00,
+    "discountPercentage": 8.0,
+    "rating": 4.79,
+    "stock": 20,
+    "brand": "Le Labo",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Red%20Lipstick/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/beauty/Red%20Lipstick/1.png"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Exfoliating AHA/BHA Clarifying Toner",
+    "description": "Gentle daily exfoliating solution with 7% glycolic acid and 2% salicylic acid to clear congested pores and refine skin texture.",
+    "category": "beauty",
+    "price": 34.00,
+    "discountPercentage": 20.0,
+    "rating": 4.73,
+    "stock": 50,
+    "brand": "Paula's Choice",
+    "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Red%20Nail%20Polish/thumbnail.png",
+    "images": [
+      "https://cdn.dummyjson.com/products/images/beauty/Red%20Nail%20Polish/1.png"
+    ]
+  }
+]
